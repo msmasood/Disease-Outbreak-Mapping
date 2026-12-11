@@ -1,13 +1,25 @@
-# Disease Outbreak Risk Mapping
+# Disease-Outbreak-Mapping
 
-**Overview**
-Demo showing how to combine environmental raster indicators (NDVI-like) and sample health case CSV to produce a risk map using a simple RandomForest model and GeoPandas for outputs.
+**Satellite & Clinical Geospatial Outbreak Risk Intelligence**  
+Concept by [Saqib Masood](https://saqibmasood.com) · All rights reserved by [VisionTact](https://visiontact.com).
 
-## Quickstart
+## Overview
+Disease-Outbreak-Mapping integrates multispectral Earth observation indicators (Sentinel-2 NDVI/NDWI, NASA MODIS Land Surface Temperature, and CHIRPS/GPM IMERG precipitation grids) with regional health surveillance CSVs to train seeded Random Forest classifiers and export RFC 7946 GeoJSON outbreak risk maps.
+
+## Architecture & Demo Modules
+- **Landing Page (`/`)**: Interactive Three.js 3D Orbital Earth globe with switchable NDVI, Thermal LST, Precipitation, and Composite Risk layers, Earth-to-Clinic architecture, Pathogen Vector Matrix, GEO-optimized FAQ, Schema.org JSON-LD `@graph`, `robots.ts`, `sitemap.ts`, and `public/llms.txt`.
+- **Interactive Demo Studio (`/demo`)**:
+  1. **Orbital Risk Observatory**: 3D Orbital Earth Globe & WGS 84 Spatial Risk Projection.
+  2. **Satellite & Health Data Ingestion**: Editable/uploadable CSV feeds & Inner-Join Integrity Audit.
+  3. **Spatiotemporal Lag Lab**: 0–4 week Pearson lag correlation explorer & Pathogen Habitat Matrix.
+  4. **Random Forest Model Studio**: Hyperparameter tuning (`n_estimators`, `random_state`, `max_depth`), confusion matrix, Brier score, and probability response curve.
+  5. **Early Warning & GeoJSON Export**: Alert cutoff simulator, field response dispatcher, and one-click RFC 7946 GeoJSON / CSV export via `/api/risk-mapping`.
+
+## Hostinger & Node.js 22 Deployment (Zero Env Vars Required)
+No external API keys, databases, or `.env` variables are required.
+
 ```bash
-python -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python src/run_risk_mapping.py
-jupyter notebook notebooks/risk_mapping.ipynb
+npm install
+npm run build
+npm run start
 ```

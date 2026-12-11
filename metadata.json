@@ -1,0 +1,5 @@
+{
+  "name": "Disease Outbreak Risk Mapping",
+  "description": "Combine environmental NDVI-like raster indicators and health case datasets to train a Random Forest model and generate spatial disease outbreak risk maps in GeoJSON format.",
+  "requestFramePermissions": []
+}

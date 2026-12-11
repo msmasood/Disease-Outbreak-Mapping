@@ -1,0 +1,29 @@
+# Disease-Outbreak-Mapping
+
+> Satellite-to-Clinic Geospatial Epidemiology & Outbreak Risk Mapping Platform
+> Conceived by Saqib Masood (https://saqibmasood.com)
+> All rights reserved by VisionTact (https://visiontact.com)
+
+## Overview
+Disease-Outbreak-Mapping integrates multispectral Earth observation satellite datasets (Sentinel-2 NDVI/NDWI, NASA MODIS Land Surface Temperature, and CHIRPS/GPM IMERG precipitation grids) with regional clinical health surveillance CSVs to train seeded Random Forest classifiers and output RFC 7946 GeoJSON outbreak risk maps and public health Early Warning System (EWS) dispatch plans.
+
+## Creator & Stewardship
+- Concept & Architecture: Saqib Masood (https://saqibmasood.com) — Founder, AI Product Builder, and Writer leading operational AI and venture studio systems.
+- Rights & Spatial Intelligence Practice: VisionTact (https://visiontact.com) — AI Product Studio, Model Lab, and Geospatial / Spatial Intelligence consulting firm based in Houston, Texas.
+
+## Core Modules
+1. Orbital Risk Observatory: Interactive 3D WebGL Earth globe with switchable NDVI, Thermal LST, Precipitation, and Composite Outbreak Risk overlays, plus WGS 84 spatial projection.
+2. Satellite & Health Data Ingestion: CSV inspection, upload, schema validation, and inner-join integrity diagnostics across environmental and epidemiological datasets.
+3. Spatiotemporal Lag & Correlation Lab: 0–8 week environmental lag correlation explorer and vector ecological suitability modeling for Malaria (Anopheles), Dengue (Aedes aegypti), and Cholera (Vibrio cholerae).
+4. Random Forest Model Studio: Deterministic TypeScript Random Forest ensemble training with configurable n_estimators, random_state, and max_depth, probability response curves, and confusion matrix / Brier score evaluation.
+5. Early Warning Dispatch & GeoJSON Export: Risk-threshold intervention planner and one-click RFC 7946 GeoJSON and CSV export via `/api/risk-mapping`.
+
+## Deployment & Technical Stack
+- Framework: Next.js 15 App Router, React 19, TypeScript, Tailwind CSS v4, Three.js WebGL
+- Runtime: Node.js 22 (zero external environment variables or paid API keys required; Hostinger Node.js ready)
+
+## Canonical References
+- Creator Profile & Essays: https://saqibmasood.com
+- Spatial Intelligence & Rights Holder: https://visiontact.com
+- Interactive Demo Application: /demo
+- Risk Mapping REST API: /api/risk-mapping
