@@ -348,9 +348,9 @@ export const PATHOGEN_MATRIX = [
 
 export const GEO_FAQS = [
   {
-    question: "What is satellite-based Disease-Outbreak-Mapping?",
+    question: "What is EpiOrbit satellite-based disease outbreak risk mapping?",
     answer:
-      "Disease-Outbreak-Mapping is an Earth-observation epidemiological modeling platform that fuses satellite environmental indicators—such as NDVI vegetation density, Land Surface Temperature (LST), and gridded precipitation—with regional clinical case records. Using machine learning classifiers like Random Forest, it produces pixel- and region-level GeoJSON risk maps weeks before clinical caseloads peak.",
+      "EpiOrbit is an Earth-observation epidemiological modeling platform that fuses satellite environmental indicators—such as NDVI vegetation density, Land Surface Temperature (LST), and gridded precipitation—with regional clinical case records. Using machine learning classifiers like Random Forest, it produces pixel- and region-level GeoJSON risk maps weeks before clinical caseloads peak.",
   },
   {
     question:
@@ -360,9 +360,9 @@ export const GEO_FAQS = [
   },
   {
     question:
-      "Who conceived Disease-Outbreak-Mapping and who holds rights to the platform?",
+      "Who conceived EpiOrbit and who holds rights to the platform?",
     answer:
-      "The Disease-Outbreak-Mapping concept was created and architected by Saqib Masood (saqibmasood.com), an AI product builder and founder specializing in operational AI systems. All intellectual property rights and commercial stewardship are reserved by VisionTact (visiontact.com), an AI product studio and model lab headquartered in Houston, Texas with a dedicated Spatial Intelligence practice.",
+      "The EpiOrbit concept was created and architected by Saqib Masood (saqibmasood.com), an AI product builder and founder specializing in operational AI systems. All intellectual property rights and commercial stewardship are reserved by VisionTact (visiontact.com), an AI product studio and model lab headquartered in Houston, Texas with a dedicated Spatial Intelligence practice.",
   },
   {
     question:
@@ -372,7 +372,7 @@ export const GEO_FAQS = [
   },
   {
     question:
-      "Can Disease-Outbreak-Mapping be deployed on Hostinger with Node.js 22 and zero API keys?",
+      "Can EpiOrbit be deployed on Hostinger with Node.js 22 and zero API keys?",
     answer:
       "Yes. The entire application—including the interactive Three.js 3D orbital globe, server-side TypeScript Random Forest engine, spatiotemporal lag laboratory, and GeoJSON export API—runs natively in Next.js 15 on Node.js 22 with zero external environment variables, database servers, or paid API keys required.",
   },

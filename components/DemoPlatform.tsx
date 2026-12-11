@@ -301,14 +301,14 @@ export default function DemoPlatform({ initialData }: DemoPlatformProps) {
               <span className="relative w-7 h-7 rounded overflow-hidden border border-slate-700 shrink-0">
                 <Image
                   src="/images/brand-logo-mark.jpg"
-                  alt="Disease-Outbreak-Mapping logo"
+                  alt="EpiOrbit logo"
                   fill
                   className="object-cover"
                   referrerPolicy="no-referrer"
                 />
               </span>
               <span className="font-[family-name:var(--font-display)] text-sm sm:text-base font-semibold tracking-tight">
-                Disease-Outbreak-Mapping
+                EpiOrbit
               </span>
             </Link>
           </div>
@@ -1065,8 +1065,7 @@ export default function DemoPlatform({ initialData }: DemoPlatformProps) {
       <footer className="bg-white border-t border-slate-200 mt-auto">
         <div className="max-w-[1440px] mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
           <span>
-            Disease-Outbreak-Mapping Interactive Studio · Node.js 22 &amp;
-            Next.js 15
+            EpiOrbit Interactive Studio · Node.js 22 &amp; Next.js 15
           </span>
           <div className="flex flex-wrap items-center gap-4">
             <a

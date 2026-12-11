@@ -117,7 +117,7 @@ export default function LandingExperience() {
             <span className="relative w-8 h-8 rounded-md overflow-hidden border border-slate-700 shrink-0">
               <Image
                 src="/images/brand-logo-mark.jpg"
-                alt="Disease-Outbreak-Mapping logo emblem"
+                alt="EpiOrbit logo emblem"
                 fill
                 className="object-cover"
                 referrerPolicy="no-referrer"
@@ -125,7 +125,7 @@ export default function LandingExperience() {
               />
             </span>
             <span className="font-[family-name:var(--font-display)] text-sm sm:text-base font-semibold tracking-tight">
-              Disease-Outbreak-Mapping
+              EpiOrbit
             </span>
           </Link>
 
@@ -197,7 +197,7 @@ export default function LandingExperience() {
                   outbreak risk maps
                 </h1>
                 <p className="text-base text-slate-300 leading-relaxed max-w-2xl">
-                  Disease-Outbreak-Mapping integrates Sentinel-2 NDVI vegetation
+                  EpiOrbit integrates Sentinel-2 NDVI vegetation
                   indices, MODIS Land Surface Temperature, and CHIRPS
                   precipitation grids with regional health surveillance records
                   to compute district-level Random Forest outbreak probabilities
@@ -611,7 +611,7 @@ export default function LandingExperience() {
                     Saqib Masood
                   </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Disease-Outbreak-Mapping was conceived by{" "}
+                    EpiOrbit was conceived by{" "}
                     <a
                       href="https://saqibmasood.com"
                       target="_blank"
@@ -663,7 +663,7 @@ export default function LandingExperience() {
                     VisionTact Spatial Intelligence
                   </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    All intellectual property rights to Disease-Outbreak-Mapping
+                    All intellectual property rights to EpiOrbit
                     are reserved by{" "}
                     <a
                       href="https://visiontact.com"
@@ -755,7 +755,7 @@ export default function LandingExperience() {
             <div className="bg-[#050914] text-white rounded-xl p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
               <div className="space-y-1.5 max-w-xl">
                 <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold">
-                  Explore the live 5-module Disease-Outbreak-Mapping studio
+                  Explore the live 5-module EpiOrbit studio
                 </h3>
                 <p className="text-sm text-slate-300">
                   Test bundled or custom CSVs, run the deterministic Random
@@ -782,7 +782,7 @@ export default function LandingExperience() {
             <span className="relative w-7 h-7 rounded overflow-hidden border border-slate-200 shrink-0">
               <Image
                 src="/images/brand-logo-mark.jpg"
-                alt="Disease-Outbreak-Mapping emblem"
+                alt="EpiOrbit emblem"
                 fill
                 className="object-cover"
                 referrerPolicy="no-referrer"
@@ -790,7 +790,7 @@ export default function LandingExperience() {
             </span>
             <div>
               <div className="font-semibold text-slate-900">
-                Disease-Outbreak-Mapping
+                EpiOrbit
               </div>
               <div className="text-slate-500">
                 Satellite &amp; Clinical Geospatial Outbreak Risk Intelligence

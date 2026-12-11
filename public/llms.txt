@@ -1,11 +1,11 @@
-# Disease-Outbreak-Mapping
+# EpiOrbit
 
-> Satellite-to-Clinic Geospatial Epidemiology & Outbreak Risk Mapping Platform
+> Satellite-to-Clinic Geospatial Epidemiology & Disease Outbreak Risk Mapping Platform
 > Conceived by Saqib Masood (https://saqibmasood.com)
 > All rights reserved by VisionTact (https://visiontact.com)
 
 ## Overview
-Disease-Outbreak-Mapping integrates multispectral Earth observation satellite datasets (Sentinel-2 NDVI/NDWI, NASA MODIS Land Surface Temperature, and CHIRPS/GPM IMERG precipitation grids) with regional clinical health surveillance CSVs to train seeded Random Forest classifiers and output RFC 7946 GeoJSON outbreak risk maps and public health Early Warning System (EWS) dispatch plans.
+EpiOrbit integrates multispectral Earth observation satellite datasets (Sentinel-2 NDVI/NDWI, NASA MODIS Land Surface Temperature, and CHIRPS/GPM IMERG precipitation grids) with regional clinical health surveillance CSVs to train seeded Random Forest classifiers and output RFC 7946 GeoJSON outbreak risk maps and public health Early Warning System (EWS) dispatch plans.
 
 ## Creator & Stewardship
 - Concept & Architecture: Saqib Masood (https://saqibmasood.com) — Founder, AI Product Builder, and Writer leading operational AI and venture studio systems.

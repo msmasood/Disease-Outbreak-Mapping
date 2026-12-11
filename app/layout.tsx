@@ -30,11 +30,12 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title:
-    "Disease-Outbreak-Mapping — Satellite & Health Geospatial Risk Intelligence by VisionTact",
+    "EpiOrbit — Satellite & Health Disease Outbreak Risk Mapping by VisionTact",
   description:
-    "Integrate Sentinel-2 NDVI, MODIS Land Surface Temperature, CHIRPS rainfall, and clinical health datasets to generate Random Forest disease outbreak risk maps in GeoJSON. Concept by Saqib Masood; all rights reserved by VisionTact.",
+    "EpiOrbit integrates Sentinel-2 NDVI, MODIS Land Surface Temperature, CHIRPS rainfall, and clinical health datasets to generate Random Forest disease outbreak risk maps in GeoJSON. Concept by Saqib Masood; all rights reserved by VisionTact.",
   keywords: [
-    "Disease Outbreak Mapping",
+    "EpiOrbit",
+    "Disease Outbreak Risk Mapping",
     "Satellite Epidemiology",
     "Geospatial AI",
     "Spatial Intelligence",
@@ -54,9 +55,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Disease-Outbreak-Mapping | VisionTact",
+    siteName: "EpiOrbit | VisionTact",
     title:
-      "Disease-Outbreak-Mapping — Satellite & Clinical Outbreak Risk Intelligence",
+      "EpiOrbit — Satellite & Clinical Disease Outbreak Risk Intelligence",
     description:
       "Earth-observation epidemiological risk mapping combining NDVI, thermal LST, precipitation anomalies, and Random Forest modeling. Concept by Saqib Masood (saqibmasood.com) · VisionTact (visiontact.com).",
     images: [
@@ -64,13 +65,13 @@ export const metadata: Metadata = {
         url: "/images/hero-orbital-earth.jpg",
         width: 1280,
         height: 720,
-        alt: "Orbital view of Earth showing satellite remote sensing swaths for disease outbreak risk mapping",
+        alt: "EpiOrbit orbital view of Earth showing satellite remote sensing swaths for disease outbreak risk mapping",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Disease-Outbreak-Mapping — Satellite & Health Risk Maps",
+    title: "EpiOrbit — Satellite & Health Disease Outbreak Risk Maps",
     description:
       "Fuse Sentinel-2 NDVI, MODIS LST, and clinical surveillance datasets into interactive 3D Earth outbreak risk maps and GeoJSON feeds. Concept by Saqib Masood · VisionTact.",
     images: ["/images/hero-orbital-earth.jpg"],
@@ -86,8 +87,9 @@ const structuredDataGraph = {
   "@graph": [
     {
       "@type": "WebApplication",
-      "@id": "https://visiontact.com/#disease-outbreak-mapping",
-      name: "Disease-Outbreak-Mapping",
+      "@id": "https://visiontact.com/#epiorbit",
+      name: "EpiOrbit",
+      alternateName: "EpiOrbit Disease Outbreak Risk Mapping",
       applicationCategory: "HealthApplication",
       operatingSystem: "All",
       browserRequirements: "Requires modern WebGL-capable browser",
@@ -147,7 +149,7 @@ const structuredDataGraph = {
     },
     {
       "@type": "FAQPage",
-      "@id": "https://visiontact.com/#disease-outbreak-mapping-faq",
+      "@id": "https://visiontact.com/#epiorbit-faq",
       mainEntity: GEO_FAQS.map((faq) => ({
         "@type": "Question",
         name: faq.question,

@@ -6,9 +6,9 @@ import DemoPlatform from "@/components/DemoPlatform";
 import { runRiskMappingPipeline } from "@/lib/risk-pipeline";
 
 export const metadata: Metadata = {
-  title: "Interactive Demo Studio — Disease-Outbreak-Mapping | VisionTact",
+  title: "Interactive Demo Studio — EpiOrbit | VisionTact",
   description:
-    "Explore the 5-module Disease-Outbreak-Mapping platform: 3D orbital globe, CSV ingestion, spatiotemporal lag analysis, Random Forest studio, and GeoJSON early-warning dispatch.",
+    "Explore the 5-module EpiOrbit disease outbreak risk mapping platform: 3D orbital globe, CSV ingestion, spatiotemporal lag analysis, Random Forest studio, and GeoJSON early-warning dispatch.",
 };
 
 export default async function DemoPage() {
@@ -28,7 +28,7 @@ export default async function DemoPage() {
     <Suspense
       fallback={
         <div className="min-h-screen bg-slate-50 flex items-center justify-center text-sm text-slate-600">
-          Loading Disease-Outbreak-Mapping Studio...
+          Loading EpiOrbit Studio...
         </div>
       }
     >

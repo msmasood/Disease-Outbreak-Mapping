@@ -1,10 +1,10 @@
-# Disease-Outbreak-Mapping
+# EpiOrbit
 
-**Satellite & Clinical Geospatial Outbreak Risk Intelligence**  
+**Satellite & Clinical Disease Outbreak Risk Intelligence**  
 Concept by [Saqib Masood](https://saqibmasood.com) · All rights reserved by [VisionTact](https://visiontact.com).
 
 ## Overview
-Disease-Outbreak-Mapping integrates multispectral Earth observation indicators (Sentinel-2 NDVI/NDWI, NASA MODIS Land Surface Temperature, and CHIRPS/GPM IMERG precipitation grids) with regional health surveillance CSVs to train seeded Random Forest classifiers and export RFC 7946 GeoJSON outbreak risk maps.
+EpiOrbit integrates multispectral Earth observation indicators (Sentinel-2 NDVI/NDWI, NASA MODIS Land Surface Temperature, and CHIRPS/GPM IMERG precipitation grids) with regional health surveillance CSVs to train seeded Random Forest classifiers and export RFC 7946 GeoJSON outbreak risk maps.
 
 ## Architecture & Demo Modules
 - **Landing Page (`/`)**: Interactive Three.js 3D Orbital Earth globe with switchable NDVI, Thermal LST, Precipitation, and Composite Risk layers, Earth-to-Clinic architecture, Pathogen Vector Matrix, GEO-optimized FAQ, Schema.org JSON-LD `@graph`, `robots.ts`, `sitemap.ts`, and `public/llms.txt`.
